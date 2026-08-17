@@ -8,8 +8,8 @@
 Niet veel gedaan vandaag, maar wel een goede herstart gemaakt. Ik merkte dat ik snel overweldigd raakte en dichtklapte, maar door mezelf de vraag te stellen *"wat is de eerste stap?"* kon ik toch aan de slag. De achtergrond was een fijne instap: concreet en overzichtelijk. Ook heb ik daarna nog nagedacht over mijn aanpak: ik wil niet meer lukraak dingen doen maar met intentie werken. Het hoeft niet perfect, het moet haalbaar zijn.
 
 De img die ik heb gegenereerd met ai, ik wil op basis van de tijd waarop de gebruiker de site bezoekt een andere afbeelding laten zien. 
-<img width="1672" height="941" alt="21a0b245-d710-4d6f-b633-73a94fcba8ae" src="https://github.com/user-attachments/assets/0069af8a-32f7-47de-8d56-6d3ce3995fd3" />
-<img width="1672" height="941" alt="2d2b874a-5130-446d-a6b6-d98e2ba50914" src="https://github.com/user-attachments/assets/b00588dc-cb4f-44c1-8ff2-c0f049bd9f9e" />
+<img width="400" height="auto" alt="21a0b245-d710-4d6f-b633-73a94fcba8ae" src="https://github.com/user-attachments/assets/0069af8a-32f7-47de-8d56-6d3ce3995fd3" />
+<img width="400" height="auto" alt="2d2b874a-5130-446d-a6b6-d98e2ba50914" src="https://github.com/user-attachments/assets/b00588dc-cb4f-44c1-8ff2-c0f049bd9f9e" />
 
 ---
 
@@ -24,16 +24,16 @@ De img die ik heb gegenereerd met ai, ik wil op basis van de tijd waarop de gebr
 Ik ben trots op de beslissing om de carrousel te versimpelen. Normaal wil ik altijd doorzetten voor wat ik in mijn hoofd heb, maar dat werkt niet altijd goed, zeker niet met beperkte tijd. Het Figma-ontwerp hielp me structuur te geven zodat ik niet afdwaalde. Een bewuste keuze: liever iets werkends opleveren dan blijven hangen in een idee dat te veel tijd kost.
 
 oude carrousel:
-<img width="940" height="657" alt="image" src="https://github.com/user-attachments/assets/83e7b693-2705-41b8-9856-1491a0a8bbdc" />
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/83e7b693-2705-41b8-9856-1491a0a8bbdc" />
 
 nieuw figma ontwerp:
-<img width="1112" height="723" alt="image" src="https://github.com/user-attachments/assets/4051a1fd-38ed-4d66-bccd-ddde3f70ca3c" />
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/4051a1fd-38ed-4d66-bccd-ddde3f70ca3c" />
 
 ontwerp voor mobile:
-<img width="649" height="892" alt="image" src="https://github.com/user-attachments/assets/5b270e20-183e-491f-a4f3-06638e24aa63" />
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/5b270e20-183e-491f-a4f3-06638e24aa63" />
 
 evolutie van de mobile carrousel:
-<img width="1733" height="548" alt="image" src="https://github.com/user-attachments/assets/c6fda2af-cd3a-48c5-ad20-9002cae87423" />
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/c6fda2af-cd3a-48c5-ad20-9002cae87423" />
 
 
 ---
