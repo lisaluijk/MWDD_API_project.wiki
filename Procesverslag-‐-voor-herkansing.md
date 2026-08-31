@@ -139,13 +139,6 @@ Behalve dat ik alleen in de ochtend wat heb gedaan ben ik blij dat het me is gel
 </details>
 
 <details>
-<summary>Weekly checkout | week 1</summary>
-
-## Weekly check-out | week 1
-
-</details>
-
-<details>
 <summary>Dag 3</summary>
 
 ### Woensdag 8 april (ziek)
@@ -190,7 +183,7 @@ Behalve dat ik alleen in de ochtend wat heb gedaan ben ik blij dat het me is gel
 </details>
 
 <details>
-<summary>Voortgangsgesprek week 2</summary>
+<summary>Dag 5</summary>
 
 ### Vrijdag 10 april (ziek)
 
@@ -242,13 +235,17 @@ Behalve dat ik alleen in de ochtend wat heb gedaan ben ik blij dat het me is gel
 </details>
 
 <details>
-<summary>Vakantie</summary>
+<summary>Dag 7</summary>
 
 ### Donderdag 30 april
 
 #### Wat heb ik vandaag gedaan?
 - **16:30–17:00** — README opgeschoond
 
+</details>
+
+<details>
+<summary>Dag 8</summary>
 ### Zaterdag 3 mei
 
 #### Wat heb ik vandaag gedaan?
@@ -271,6 +268,11 @@ Aanvullend probleem: veel platen hebben geen tracklist of afspeelduur.
 - [parseInt — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt)
 - [Array.sort — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
 
+</details>
+
+<details>
+<summary>Dag 9</summary>
+
 ### Zondag 4 mei
 
 #### Wat heb ik vandaag gedaan?
@@ -285,6 +287,11 @@ Aanvullend probleem: veel platen hebben geen tracklist of afspeelduur.
 #### Gebruikte bronnen
 - [Spread syntax — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
 - [Pixel Corners generator](https://pixelcorners.lukeb.co.uk/?radius=8&multiplier=4)
+
+</details>
+
+<details>
+<summary>Dag 10</summary>
 
 ### Maandag 5 mei
 
@@ -302,6 +309,11 @@ Aanvullend probleem: veel platen hebben geen tracklist of afspeelduur.
 - [offsetWidth — MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/offsetWidth)
 - [Math.abs — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
 
+</details>
+
+<details>
+<summary>Dag 11</summary>
+
 ### Woensdag 7 mei
 
 #### Wat heb ik vandaag gedaan?
@@ -312,3 +324,5 @@ Aanvullend probleem: veel platen hebben geen tracklist of afspeelduur.
 
 #### Gebruikte bronnen
 - [Canvas pixel manipulation — MDN](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas)
+
+</details>
