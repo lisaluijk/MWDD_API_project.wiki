@@ -27,9 +27,9 @@ Via een knop kan de gebruiker een equalizer openen. De equalizer luistert via de
 |---|---|
 | Framework | Astro (server-side rendering) |
 | Content API | Discogs API |
-| Web API 1 | Web Audio API + Canvas API (equalizer) |
-| Web API 2 | Picture-in-Picture API (zwevend equalizer venster) |
-| Web API 3 | `matchMedia` / `getBoundingClientRect` (responsive carrousel logica) |
+| Web API 1 | Web Audio API (equalizer data) |
+| Web API 2 | Canvas API (equalizer visuals) |
+| Web API 3 | Picture-in-Picture API (zwevend equalizer venster)
 
 ---
 
@@ -39,8 +39,9 @@ Via een knop kan de gebruiker een equalizer openen. De equalizer luistert via de
 De applicatie is volledig gebouwd in Astro. De pagina's worden server-side gerenderd. De Discogs API wordt server-side aangeroepen zodat de API-sleutel niet zichtbaar is in de browser.
 
 **Minimaal een overzichts- en detailpagina**
-- De **startpagina** (`index`) is de overzichtspagina waar de gebruiker zijn keuzes maakt.
-- De **resultatenpagina** (`results`) is de detailpagina waar de geselecteerde records worden getoond met alle bijbehorende informatie.
+- De **startpagina** (`index`) is de startpagina waar de gebruiker zijn keuzes maakt.
+- De **resultatenpagina** (`results`) is de overzichtspagina waar de geselecteerde records worden getoond met alle bijbehorende informatie.
+- Wanneer een record **actief** is in de carousel worden de details van dat record laten zien. 
 
 **Minimaal één content API**
 De **Discogs API** levert alle recorddata: albumhoezen, titels, artiesten, jaren en genres.
