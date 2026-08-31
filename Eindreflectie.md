@@ -24,9 +24,9 @@ Ik heb ook geleerd dat structuur helpt. Een snel Figma-ontwerp maken voordat ik 
 
 De onderdelen waar ik het meest van heb geleerd zijn de mobiele carrousel en de equalizer.
 
-De mobiele carrousel leek op het eerste gezicht een klein probleem (het eerste en laatste record waren niet bereikbaar) maar het oplossen ervan vergde een goed begrip van hoe `scroll-snap`, `padding-block` en `scroll-padding-block` zich tot elkaar verhouden. Ik heb meerdere oplossingen geprobeerd die elk een nieuw probleem introduceerden, totdat ik begreep waarom de browser terugsnappte en wat er structureel moest veranderen.
+Een bug bij de mobiele carrousel leek op het eerste gezicht een klein probleem (het eerste en laatste record waren niet bereikbaar) maar het oplossen ervan vergde een goed begrip van hoe `scroll-snap`, `padding-block` en `scroll-padding-block` zich tot elkaar verhouden en veel doorzettingsvermogen. Ik heb meerdere oplossingen geprobeerd die elk een nieuw probleem introduceerden, totdat ik uiteindelijk met een mix van de verschillende dingen die ik had geprobeerd de carrousel wel werkend kreeg.
 
-De equalizer was een leuke uitdaging. Ik had eerder al met de Web Audio API gewerkt, maar de combinatie met Canvas en Picture-in-Picture was nieuw. Het grootste obstakel was dat de PiP API niet direct met een `<canvas>` werkt, ik moest de canvas-output via `captureStream()` naar een verborgen `<video>` sturen. Dat was een goed voorbeeld van hoe je soms een omweg moet bedenken omdat de directe route niet beschikbaar is.
+De equalizer was een leuke uitdaging. Ik had eerder al met de Web Audio API gewerkt, maar de combinatie met Picture-in-Picture was nieuw. Het grootste obstakel was dat de PiP API niet direct met een `<canvas>` werkt, ik moest de canvas-output via `captureStream()` naar een verborgen `<video>` sturen. Dat was een goed voorbeeld van hoe je soms een omweg moet bedenken omdat de directe route niet beschikbaar is.
 
 ---
 
