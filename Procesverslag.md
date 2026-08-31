@@ -41,27 +41,19 @@ evolutie van de mobile carrousel:
 ### Woensdag 13 augustus
 
 #### Wat heb ik vandaag gedaan?
-- **Ochtend/middag** — Equalizer gebouwd met de Web Audio API, Canvas API en Picture-in-Picture API
+- **Ochtend/middag** — Equalizer gemaakt met de Web Audio API, Canvas API en Picture-in-Picture API,ik heb hiervoor de volgende tutorials gevolgd: [tut 1](https://www.youtube.com/watch?v=f0dwg99EVfo) en [[tut 2](https://www.youtube.com/watch?v=Yvz_axxWG4Y)
 
 #### Toelichting
 Ik wilde een visualizer toevoegen die reageert op microfooninput en in een zwevend venster getoond wordt via de Picture-in-Picture API. Dit heb ik stap voor stap opgebouwd:
 
 1. **HTML opgezet** — een knop om de visualizer te starten, een verborgen `<canvas>` voor de tekening en een verborgen `<video>` element.
 2. **Microfooninput** — via `getUserMedia` en de Web Audio API wordt het microfoongeluid ingeladen en door een `AnalyserNode` gehaald die de frequentiedata uitleest.
-3. **Canvas tekening** — de frequentiedata wordt gebruikt om balkjes te tekenen op de canvas. De stijl sluit aan bij de rest van de site: donkere achtergrond, 8bit/ pixelvibe, en kleuren van blauw naar paars naar roze op basis van frequentie.
+3. **Canvas tekening** — de frequentiedata wordt gebruikt om balkjes te tekenen op de canvas. De stijl sluit aan bij de rest van de site
 4. **Picture-in-Picture** — de canvas-output wordt via `captureStream()` naar een `<video>` element gestuurd, waarna `requestPictureInPicture()` het zwevende venster opent.
 
 #### Problemen
 - **Canvas werkt niet direct in PiP**, de Picture-in-Picture API werkt alleen met een `<video>` element, niet met een `<canvas>`. De oplossing was om `canvas.captureStream()` te gebruiken om de canvas-output als videostream door te sturen naar een verborgen `<video>`, en dát element in PiP te zetten.
 - **Browserondersteuning** — Document Picture-in-Picture is niet in alle browsers beschikbaar. Ik heb daarom gekozen voor de standaard Video PiP API, die breder ondersteund wordt.
-
-#### Gebruikte API's
-| Onderdeel | API |
-|---|---|
-| Microfooninput | Web Audio API (`getUserMedia` + `AudioContext`) |
-| Frequentiedata uitlezen | `AnalyserNode` + `getByteFrequencyData` |
-| Visualisatie tekenen | Canvas API |
-| Zwevend venster | Picture-in-Picture API |
 
 ---
 
