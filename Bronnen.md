@@ -1,6 +1,7 @@
 ## Bronnen
 
 ### Discogs API
+
 - [Discogs API tutorial — Alex Rabin](https://www.alexrabin.com/blog/discogs-api-tutorial)  
   Gebruikt voor het inladen en gebruiken van de Discogs API.
 
@@ -24,13 +25,13 @@
   Gebruikt voor uitleg over het maken van objecten.
 
 - [Map — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)  
-  Snappen hoe het werkt
+  Gebruikt om te begrijpen hoe `Map` werkt.
 
 - [Set — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)  
-  Snappen hoe het werkt
+  Gebruikt om te begrijpen hoe `Set` werkt en dubbele waarden te verwijderen.
 
 - [URL API — MDN](https://developer.mozilla.org/en-US/docs/Web/API/URL)  
-  Snappen hoe een url uit te lezen
+  Gebruikt om te begrijpen hoe URL-parameters uit te lezen.
 
 - [Huidige URL ophalen — Stack Overflow](https://stackoverflow.com/questions/1034621/get-the-current-url-with-javascript)  
   Gebruikt als aanvullende uitleg bij het uitlezen van URL-gegevens.
@@ -40,6 +41,12 @@
 
 - [Array.sort — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)  
   Gebruikt tijdens het onderzoeken van het sorteren en shuffelen van records.
+
+- [Array.prototype.flatMap() — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap)  
+  Gebruikt om alle genres uit de recorddata samen te voegen tot één array.
+
+- [Array.prototype.some() — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)  
+  Gebruikt om te controleren of een record minstens één van de geselecteerde genres bevat.
 
 - [Spread syntax — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)  
   Gebruikt bij het kopiëren en bewerken van arrays.
@@ -64,40 +71,17 @@
   Gebruikt om te berekenen welk record het dichtst bij het midden van de carrousel staat.
 
 - [Pixel Corners generator](https://pixelcorners.lukeb.co.uk/?radius=8&multiplier=4)  
-  Gebruikt als inspiratie/hulpmiddel voor pixelachtige randen in de interface.
+  Gebruikt als inspiratie en hulpmiddel voor pixelachtige randen in de interface.
 
-- [inspiratie website](https://codefoodpixels.com/)
-  Gebruikt als inspiratie voor de buttons
+- [Inspiratie website](https://codefoodpixels.com/)  
+  Gebruikt als inspiratie voor de knoppen.
 
 ---
 
-### Canvas
+### Audio visualizer, Canvas en Picture-in-Picture
 
 - [Canvas pixel manipulation — MDN](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas)  
   Gebruikt tijdens het onderzoeken van Canvas en pixelbewerking.
-
-
-### Discogs
-
-- [Tutorial Discogs API — Alex Rabin](https://www.alexrabin.com/blog/discogs-api-tutorial)  
-  Gebruikt voor het ophalen van mijn Discogs-collectie en het werken met de Discogs API.
-
----
-
-### JavaScript en data verwerken
-
-- [Array.prototype.flatMap() — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap)  
-  Gebruikt om alle genres uit de recorddata samen te voegen tot één array.
-
-- [Array.prototype.sort() — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)  
-  Gebruikt om de genres alfabetisch te sorteren.
-
-- [Array.prototype.some() — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)  
-  Gebruikt om te controleren of een record minstens één van de geselecteerde genres bevat.
-
----
-
-### Audio visualizer en Canvas
 
 - [Visualizations with Web Audio API — MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Visualizations_with_Web_Audio_API)  
   Gebruikt als inspiratie en uitleg voor het visualiseren van frequentiedata met een `AnalyserNode`.
@@ -115,7 +99,7 @@
 
 ### AI-hulp
 
-- **ChatGPT en claude**  
+- **ChatGPT en Claude**  
   Gebruikt als hulpmiddel bij:
   - foutafhandeling na het ophalen van de Discogs API;
   - het Fisher-Yates shuffle-algoritme en array destructuring;
@@ -123,5 +107,3 @@
   - het optimaliseren van de scrollfunctie met `requestAnimationFrame()`;
   - het zoeken naar een oplossing voor Canvas in Picture-in-Picture;
   - het tekenen van de pixelachtige window-styling in Canvas.
-
-
